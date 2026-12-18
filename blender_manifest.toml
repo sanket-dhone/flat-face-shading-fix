@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "flat_face_shading_fix"
+name = "Flat Face Shading Fix"
+version = "1.0.0"
+tagline = "One-click repair of blotchy flat faces on STEP and CAD imports"
+maintainer = "Sanket Dhone"
+type = "add-on"
+
+tags = ["Mesh", "Import-Export"]
+
+# Mesh.corner_normals and attribute-based custom normals.
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
